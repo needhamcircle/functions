@@ -3,7 +3,7 @@ module github.com/needhamcircle/functions
 go 1.26.0
 
 require (
-	github.com/GoogleCloudPlatform/functions-framework-go v1.9.2
+	github.com/GoogleCloudPlatform/functions-framework-go v1.9.3
 	google.golang.org/api v0.318.0
 )
 
